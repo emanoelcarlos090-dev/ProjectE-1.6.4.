@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "projecte164",
+    "name": "ProjectE 1.6.4 Port",
+    "description": "Projeto independente de transmutação e EMC para Minecraft 1.6.4.",
+    "version": "0.1.0",
+    "mcversion": "1.6.4",
+    "url": "",
+    "updateUrl": "",
+    "authorList": ["ProjectE-1.6.4 contributors"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "parent": ""
+  }
+]
